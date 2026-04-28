@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startup Hub Home | company IT Park</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .smooth-hover { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        /* Richer, darker gradient for more premium feel */
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(17, 24, 39, 0.98) 0%, rgba(30, 27, 75, 0.9) 100%), url('company.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        /* Electric Blue to Violet gradient for text */
+        .text-gradient {
+            background: linear-gradient(to right, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-animated-gradient {
+            background: linear-gradient(270deg, #111827, #1e3a8a, #4c1d95, #111827);
+            background-size: 400% 400%;
+            animation: gradientAnimation 12s ease infinite;
+        }
+        @keyframes gradientAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .testimonial-glow {
+            box-shadow: 0 0 40px rgba(139, 92, 246, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800 antialiased overflow-x-hidden">
+
+    <nav class="bg-white/95 backdrop-blur-md shadow-sm fixed w-full z-50 top-0 transition-all duration-300 h-24 flex items-center border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex justify-between items-center">
+            
+            <a href="startups.html" class="flex items-center gap-3 cursor-pointer">
+                <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\companylogo1.png" alt="company Logo" class="h-12 w-auto">
+                <div class="hidden sm:block border-l-2 border-gray-300 pl-3">
+                    <span class="block text-sm font-black text-gray-900 tracking-widest uppercase">Startup</span>
+                    <span class="block text-xs font-bold text-violet-600 tracking-widest uppercase">Ecosystem</span>
+                </div>
+            </a>
+            
+            <div class="hidden lg:flex space-x-7 items-center font-bold text-gray-700 text-sm tracking-wide">
+                <a href="startups.html" class="text-violet-600 border-b-2 border-violet-600 pb-1">Hub Home</a>
+                <a href="cabins.html" class="hover:text-violet-600 transition">Workspaces</a>
+                <a href="features.html" class="hover:text-violet-600 transition">Amenities</a>
+                <a href="pricing.html" class="hover:text-violet-600 transition">Pricing</a>
+                <a href="#testimonial" class="hover:text-violet-600 transition">Founder Story</a>
+                <a href="#events" class="hover:text-violet-600 transition">Events</a>
+                
+                <a href="index.html" class="text-gray-400 hover:text-violet-600 transition flex items-center border-l border-gray-200 pl-6">
+                    <i class="fa-solid fa-building mr-2"></i> IT Park
+                </a>
+
+                <a href="booking.html" class="bg-violet-600 text-white px-7 py-3 rounded-full shadow-lg hover:bg-violet-700 hover:shadow-2xl transition transform hover:-translate-y-1">Book Your Space</a>
+            </div>
+
+            <div class="lg:hidden flex items-center">
+                <button id="mobile-menu-btn" class="text-gray-600 hover:text-violet-600 text-3xl"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center pt-24 hero-gradient text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full py-20">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="inline-flex items-center gap-3 px-5 py-2.5 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm mb-8">
+                    <span class="w-2.5 h-2.5 rounded-full bg-violet-400 animate-pulse"></span>
+                    <span class="text-sm font-bold tracking-widest uppercase text-violet-100">South Tamil Nadu's Premier Launchpad</span>
+                </div>
+                
+                <h1 class="text-6xl md:text-8xl font-black tracking-tighter mb-8 leading-[1.1]">
+                    Build the Future. <br> <span class="text-gradient">Scale Your Startup.</span>
+                </h1>
+                
+                <p class="text-xl md:text-2xl text-violet-100 mb-12 leading-relaxed max-w-2xl mx-auto font-light">
+                    Premium plug-and-play cabins, biometric security, mentorship, and a thriving community of creators in Kalakad. Your vision deserves a workspace that matches its ambition.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                    <a href="cabins.html" class="bg-violet-600 text-white px-12 py-5 rounded-full font-extrabold hover:bg-violet-500 transition shadow-[0_0_40px_rgba(139,92,246,0.5)] transform hover:-translate-y-1 text-center text-lg flex items-center justify-center">
+                        Explore Workspaces <i class="fa-solid fa-arrow-right ml-3"></i>
+                    </a>
+                    <a href="pricing.html" class="bg-transparent border-2 border-white/30 text-white px-12 py-5 rounded-full font-extrabold hover:bg-white hover:text-gray-900 transition shadow-xl transform hover:-translate-y-1 text-center text-lg backdrop-blur-sm">
+                        View Pricing Plans
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-violet-600 rounded-full mix-blend-multiply filter blur-[100px] opacity-10 -translate-x-1/2 translate-y-1/2"></div>
+    </section>
+
+    <section class="relative z-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto -mt-16 mb-24">
+        <div class="bg-white rounded-[2.5rem] shadow-2xl p-8 lg:p-14 grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-gray-100 text-center border border-gray-50">
+            <div class="smooth-hover hover:-translate-y-2">
+                <h3 class="text-5xl md:text-6xl font-black text-violet-600 mb-2">24/7</h3>
+                <p class="text-gray-500 font-bold uppercase tracking-widest text-xs">Access & Campus Security</p>
+            </div>
+            <div class="smooth-hover hover:-translate-y-2">
+                <h3 class="text-5xl md:text-6xl font-black text-gray-900 mb-2">100<span class="text-3xl">MBps</span></h3>
+                <p class="text-gray-500 font-bold uppercase tracking-widest text-xs">Dedicated LAN (Upgradable)</p>
+            </div>
+            <div class="smooth-hover hover:-translate-y-2">
+                <h3 class="text-5xl md:text-6xl font-black text-gray-900 mb-2">30+</h3>
+                <p class="text-gray-500 font-bold uppercase tracking-widest text-xs">Community Events Monthly</p>
+            </div>
+            <div class="smooth-hover hover:-translate-y-2">
+                <h3 class="text-5xl md:text-6xl font-black text-violet-600 mb-2">₹0</h3>
+                <p class="text-gray-500 font-bold uppercase tracking-widest text-xs">Setup or Maintenance Fees</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="advantage" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center gap-20">
+            <div class="lg:w-1/2 relative group">
+                <div class="absolute inset-0 bg-gradient-to-tr from-violet-600 to-cyan-400 rounded-[3rem] transform translate-x-6 translate-y-6 group-hover:translate-x-8 group-hover:translate-y-8 transition-transform duration-500"></div>
+                <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\company19.jpeg" class="relative z-10 rounded-[3rem] shadow-2xl border-8 border-white object-cover h-[500px] md:h-[650px] w-full" alt="Collaborative Startup Team">
+            </div>
+            <div class="lg:w-1/2">
+                <span class="text-violet-600 font-black uppercase tracking-widest text-sm mb-4 block">The company Advantage</span>
+                <h2 class="text-4xl md:text-6xl font-extrabold text-gray-900 mb-8 leading-tight tracking-tighter">Your Ecosystem for Hyper-Growth.</h2>
+                <p class="text-lg text-gray-600 mb-10 leading-relaxed font-medium">
+                    Forget the headaches of managing facilities. We've built South Tamil Nadu's most flexible and high-tech startup ecosystem so your team can focus entirely on developing product and acquiring customers. 
+                </p>
+                <div class="space-y-8 mb-12">
+                    <div class="flex gap-5 items-start">
+                        <div class="w-14 h-14 rounded-2xl bg-white shadow-lg border border-gray-100 flex items-center justify-center text-violet-600 flex-shrink-0 text-2xl mt-1"><i class="fa-solid fa-seedling"></i></div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900">Incubation Support</h4>
+                            <p class="text-gray-500 text-sm mt-1">Get legal support, company registration help, and guidance for government grants.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-5 items-start">
+                        <div class="w-14 h-14 rounded-2xl bg-white shadow-lg border border-gray-100 flex items-center justify-center text-violet-600 flex-shrink-0 text-2xl mt-1"><i class="fa-solid fa-people-group"></i></div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-900">Networking grid</h4>
+                            <p class="text-gray-500 text-sm mt-1">Direct access to local mentors, Angel investors, and VCs visiting the IT Park.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="features.html" class="inline-flex items-center text-lg font-bold text-violet-600 hover:text-violet-800 transition group">
+                    Explore All Campus Amenities 
+                    <span class="w-12 h-12 ml-4 rounded-full bg-violet-50 text-violet-600 flex items-center justify-center group-hover:bg-violet-600 group-hover:text-white transition transform group-hover:translate-x-2 shadow-sm"><i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonial" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 max-w-2xl mx-auto">
+                <span class="text-violet-600 font-black uppercase tracking-widest text-sm mb-4 block">Featured Success Story</span>
+                <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tighter leading-tight">Hear it from the creator.</h2>
+                <div class="w-24 h-1.5 bg-violet-600 mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="max-w-5xl mx-auto">
+                <div class="bg-gray-50 p-10 md:p-16 rounded-[3rem] border border-gray-100 flex flex-col md:flex-row items-center md:items-start text-center md:text-left smooth-hover hover:testimonial-glow group gap-10 lg:gap-14 relative overflow-hidden">
+                    <i class="fa-solid fa-quote-right absolute -bottom-10 -right-10 text-[10rem] text-violet-100/50 group-hover:text-violet-200/50 transition duration-500"></i>
+                    
+                    <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\founder.png" alt="Founder" class="w-36 h-76 md:w-48 md:h-78 box-full border-[px] border-white shadow-2xl group-hover:scale-105 transition duration-500 flex-shrink-0 z-10">
+                    
+                    <div class="relative z-10">
+                        <div class="flex items-center justify-center md:justify-start text-yellow-400 mb-6 text-xl">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-xl md:text-3xl text-gray-700 leading-relaxed font-semibold mb-8 tracking-tight">"company IT Park gave us the exact professional environment we needed. The biometric access for our private 8-seater cabin provides total IP protection. We grew from 4 members to 12 members in just 8 months here!"</p>
+                        <div>
+                            <h4 class="text-2xl md:text-3xl font-extrabold text-gray-900">Mr. RAGUPATHY R</h4>
+                            <p class="text-violet-600 font-bold text-sm md:text-base uppercase tracking-widest mt-2">MD & Founder, company IT Park</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cabins" class="py-32 bg-gray-50 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6 max-w-6xl mx-auto">
+                <div class="max-w-2xl">
+                    <span class="text-violet-600 font-black uppercase tracking-widest text-sm mb-4 block">Workspace Configurations</span>
+                    <h2 class="text-4xl md:text-6xl font-extrabold text-gray-900 tracking-tighter leading-tight">Spaces that scale <br>with your vision.</h2>
+                </div>
+                <a href="cabins.html" class="hidden md:inline-flex items-center bg-gray-900 text-white px-8 py-4 rounded-full font-bold hover:bg-violet-600 transition shadow-lg transform hover:-translate-y-1">
+                    View All Cabin Sizes <i class="fa-solid fa-arrow-right ml-3"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-stretch">
+                <div class="bg-white rounded-[2.5rem] p-8 border border-gray-100 smooth-hover hover:border-violet-300 hover:shadow-xl group flex flex-col">
+                    <div class="overflow-hidden rounded-[2rem] mb-8 shadow-md">
+                        <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\company22.jpeg" class="w-full h-64 object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="mb-8 flex-grow">
+                        <h3 class="text-2xl font-extrabold text-gray-900 mb-2">4-Seater Private Cabin</h3>
+                        <p class="text-gray-500 font-medium">Perfect for early-stage teams & core foundational founders.</p>
+                        <ul class="space-y-3 mt-6 text-gray-700 font-medium text-sm">
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i> Dedicated Bio-metrics</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-2"></i> Free Meeting Room Hours</li>
+                        </ul>
+                    </div>
+                    <a href="cabins.html" class="block text-center w-full bg-gray-100 text-gray-900 font-bold py-4 rounded-2xl hover:bg-violet-600 hover:text-white transition shadow-sm mt-auto">View Details</a>
+                </div>
+
+                <div class="bg-indigo-950 rounded-[2.5rem] p-8 shadow-2xl transform lg:-translate-y-6 border-2 border-violet-500 relative text-white smooth-hover lg:hover:-translate-y-10 group flex flex-col">
+                    <div class="absolute -top-5 left-1/2 transform -translate-x-1/2 bg-violet-600 text-white px-6 py-2 rounded-full text-xs font-black uppercase tracking-widest shadow-lg">Most Popular</div>
+                    <div class="overflow-hidden rounded-[2rem] mb-8 shadow-md border-4 border-indigo-900/50">
+                        <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\company23.jpeg" class="w-full h-64 object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="mb-8 flex-grow">
+                        <h3 class="text-3xl font-extrabold mb-2">8-Seater Growth Suite</h3>
+                        <p class="text-indigo-200 font-medium">Ideal for growing teams with managers and core developers.</p>
+                        <ul class="space-y-3 mt-6 text-indigo-100 font-medium text-sm">
+                            <li><i class="fa-solid fa-check text-violet-400 mr-2"></i> Integrated storage cabinets</li>
+                            <li><i class="fa-solid fa-check text-violet-400 mr-2"></i> Private 2 manager cubicles</li>
+                        </ul>
+                    </div>
+                    <a href="cabins.html" class="block text-center w-full bg-violet-600 text-white font-extrabold py-4 rounded-2xl hover:bg-violet-500 transition shadow-xl mt-auto">View Details</a>
+                </div>
+
+                <div class="bg-white rounded-[2.5rem] p-8 border border-gray-100 smooth-hover hover:border-violet-300 hover:shadow-xl group flex flex-col">
+                    <div class="overflow-hidden rounded-[2rem] mb-8 shadow-md relative">
+                        <div class="absolute inset-0 bg-gray-900/20 group-hover:bg-transparent transition duration-700 z-10"></div>
+                        <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\company20.jpeg" class="w-full h-64 object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="mb-8 flex-grow">
+                        <h3 class="text-2xl font-extrabold text-gray-900 mb-2">15+ Member Private Wing</h3>
+                        <p class="text-gray-500 font-medium">A complete private suite for scaled agencies and global tech firms.</p>
+                    </div>
+                    <a href="cabins.html" class="block text-center w-full bg-gray-100 text-gray-900 font-bold py-4 rounded-2xl hover:bg-violet-600 hover:text-white transition shadow-sm mt-auto">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between mb-20 max-w-6xl mx-auto gap-8">
+                <div class="max-w-xl text-center md:text-left">
+                    <span class="text-violet-600 font-black uppercase tracking-widest text-sm mb-4 block">Life at company</span>
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tighter">Connecting South Tamil Nadu Tech.</h2>
+                    <p class="mt-6 text-xl text-gray-600 leading-relaxed">It's not just about coding. Build your network, join hackathons, and attend VC workshops right inside Kalakad.</p>
+                </div>
+                <div class="flex gap-4">
+                    <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\company12.jpeg" alt="Event" class="w-40 h-40 rounded-full object-cover shadow-xl border-4 border-white transform hover:scale-105 transition">
+                    <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\company19.jpeg" alt="Event" class="w-40 h-40 rounded-full object-cover shadow-xl border-4 border-white transform -translate-y-8 hover:scale-105 transition">
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100 hover:shadow-xl smooth-hover transition">
+                    <i class="fa-solid fa-microphone text-3xl text-violet-600 mb-6"></i>
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Founder Fireside</h4>
+                    <p class="text-gray-600 text-sm">Monthly chats with successful founders.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100 hover:shadow-xl smooth-hover transition">
+                    <i class="fa-solid fa-code text-3xl text-violet-600 mb-6"></i>
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Weekend Hackathons</h4>
+                    <p class="text-gray-600 text-sm">Build & launch in 48 hours.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100 hover:shadow-xl smooth-hover transition">
+                    <i class="fa-solid fa-money-bill-trend-up text-3xl text-violet-600 mb-6"></i>
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Investor Meetups</h4>
+                    <p class="text-gray-600 text-sm">Quarterly pitches to visiting VCs.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100 hover:shadow-xl smooth-hover transition">
+                    <i class="fa-solid fa-palette text-3xl text-violet-600 mb-6"></i>
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Creative Mixer</h4>
+                    <p class="text-gray-600 text-sm">For designers & creative founders.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-16">
+                <a href="gallery.html" class="inline-block bg-gray-900 text-white font-bold py-4 px-10 rounded-full hover:bg-violet-600 transition shadow-lg transform hover:-translate-y-1">View Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10" style="background-image: repeating-linear-gradient(45deg, #a78bfa 25%, transparent 25%, transparent 75%, #a78bfa 75%, #a78bfa), repeating-linear-gradient(45deg, #a78bfa 25%, transparent 25%, transparent 75%, #a78bfa 75%, #a78bfa); background-position: 0 0, 20px 20px; background-size: 40px 40px;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-animated-gradient rounded-[3rem] p-12 md:p-20 text-center text-white shadow-3xl relative overflow-hidden">
+                <h2 class="text-4xl md:text-7xl font-black mb-8 relative z-10 tracking-tighter leading-tight">Ready to launch <br>in Kalakad?</h2>
+                <p class="text-xl md:text-2xl text-violet-100 mb-12 max-w-2xl mx-auto relative z-10 font-light">Flexible desks from ₹4,500/month. Biometric cabins from ₹16,000/month. No hidden maintenance, pure startup energy.</p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 justify-center relative z-10">
+                    <a href="pricing.html" class="bg-violet-600 text-white font-black text-xl px-12 py-5 rounded-full hover:bg-violet-500 transition shadow-[0_0_30px_rgba(139,92,246,0.6)] transform hover:scale-105">
+                        View Complete Pricing Table
+                    </a>
+                    <a href="gallery.html" class="inline-flex items-center justify-center bg-transparent border-2 border-white/50 text-white font-black text-xl px-12 py-5 rounded-full hover:bg-white hover:text-gray-900 transition shadow-xl backdrop-blur-sm">
+                        View Hub Gallery
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-950 text-gray-400 pt-24 pb-12 border-t border-indigo-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-16">
+                <div class="lg:col-span-5">
+                    <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\companyWhite.svg" alt="company IT Park Logo" class="h-10 mb-8 mx-auto md:mx-0 opacity-90">
+                    <p class="text-gray-400 text-lg leading-relaxed mb-10 max-w-sm mx-auto md:mx-0 font-medium">
+                        Empowering South Tamil Nadu's next tech giants. Built for founders, by creators inside company IT Park Ecosystem.
+                    </p>
+                    <div class="flex space-x-6 justify-center md:justify-start">
+                        <a href="#" class="w-12 h-12 bg-gray-900 rounded-full flex items-center justify-center text-white hover:bg-violet-600 transition shadow"><i class="fa-brands fa-linkedin-in text-xl"></i></a>
+                        <a href="#" class="w-12 h-12 bg-gray-900 rounded-full flex items-center justify-center text-white hover:bg-violet-600 transition shadow"><i class="fa-brands fa-instagram text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-7 grid grid-cols-2 md:grid-cols-3 gap-10">
+                    <div>
+                        <h4 class="text-white font-black mb-6 uppercase tracking-widest text-sm">Startup Ecosystem</h4>
+                        <ul class="space-y-4 font-bold text-gray-500 text-base">
+                            <li><a href="cabins.html" class="hover:text-violet-500 transition">Workspaces</a></li>
+                            <li><a href="features.html" class="hover:text-violet-500 transition">Amenities</a></li>
+                            <li><a href="pricing.html" class="hover:text-violet-500 transition">Pricing Plans</a></li>
+                            <li><a href="gallery.html" class="hover:text-violet-500 transition">Gallery</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-black mb-6 uppercase tracking-widest text-sm">IT Consulting</h4>
+                        <ul class="space-y-4 font-bold text-gray-500 text-base">
+                            <li><a href="index.html#about" class="hover:text-violet-500 transition">About IT Park</a></li>
+                            <li><a href="index.html#services" class="hover:text-violet-500 transition">Custom Software</a></li>
+                            <li><a href="index.html#services" class="hover:text-violet-500 transition">Cloud Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-span-2 md:col-span-1">
+                        <h4 class="text-white font-black mb-6 uppercase tracking-widest text-sm">Contact Hub</h4>
+                        <ul class="space-y-4 font-bold text-gray-500 text-sm">
+                            <li class="flex items-center justify-center md:justify-start"><i class="fa-solid fa-phone text-violet-500 mr-3 text-base"></i> 9876543210</li>
+                            <li class="flex items-center justify-center md:justify-start"><i class="fa-solid fa-envelope text-violet-500 mr-3 text-base"></i> admin@companysoft.com</li>
+                            <li class="leading-relaxed flex items-start justify-center md:justify-start"><i class="fa-solid fa-location-dot text-violet-500 mr-3 mt-1 text-base"></i> <span class="text-left">company IT PARK, Address, City<br>Tamilnadu - Pincode</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-indigo-950 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 font-medium text-sm gap-4">
+                <p>&copy; 2026 company IT Park Startup Hub. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-violet-500 transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-violet-500 transition">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+        
+        // Auto-close menu when link clicked
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>

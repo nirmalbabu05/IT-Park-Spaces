@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community & Events | Freelance Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .smooth-hover { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .hero-gradient { background: linear-gradient(135deg, rgba(15, 23, 42, 0.98) 0%, rgba(8, 145, 178, 0.85) 100%), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=2000'); background-size: cover; background-position: center; background-attachment: fixed; }
+        .text-gradient { background: linear-gradient(to right, #22d3ee, #3b82f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800 antialiased overflow-x-hidden">
+
+    <nav class="bg-white/95 backdrop-blur-md shadow-sm fixed w-full z-50 top-0 transition-all duration-300 h-24 flex items-center border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex justify-between items-center">
+            <a href="freelance.html" class="flex items-center gap-3 cursor-pointer group">
+                <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\companylogo1.png" alt="company Logo" class="h-12 w-auto transform group-hover:scale-105 transition">
+                <div class="hidden sm:block border-l-2 border-gray-300 pl-3">
+                    <span class="block text-sm font-black text-gray-900 tracking-widest uppercase">Freelance</span>
+                    <span class="block text-xs font-bold text-cyan-600 tracking-widest uppercase">Ecosystem</span>
+                </div>
+            </a>
+            <div class="hidden lg:flex space-x-7 items-center font-bold text-gray-700 text-sm tracking-wide">
+                <a href="freelance.html" class="hover:text-cyan-600 transition">Hub Home</a>
+                <a href="freelance-desks.html" class="hover:text-cyan-600 transition">Desk Plans</a>
+                <a href="freelance-amenities.html" class="hover:text-cyan-600 transition">Perks</a>
+                <a href="freelance-pricing.html" class="hover:text-cyan-600 transition">Pricing</a>
+                <a href="freelance-community.html" class="text-cyan-600 border-b-2 border-cyan-600 pb-1">Community</a>
+                <a href="index.html" class="text-gray-400 hover:text-cyan-600 transition flex items-center border-l border-gray-200 pl-6"><i class="fa-solid fa-building mr-2"></i> IT Park</a>
+                <a href="freelance-booking.html" class="bg-cyan-600 text-white px-7 py-3 rounded-full shadow-lg hover:bg-cyan-700 transition transform hover:-translate-y-1">Book a Desk</a>
+            </div>
+            <div class="lg:hidden flex items-center"><button id="mobile-menu-btn" class="text-gray-600 text-3xl"><i class="fa-solid fa-bars"></i></button></div>
+        </div>
+    </nav>
+
+    <section class="relative pt-40 pb-32 hero-gradient text-white text-center">
+        <div class="max-w-4xl mx-auto px-4 relative z-10">
+            <span class="text-cyan-400 font-bold tracking-widest uppercase text-sm mb-4 block">The company Network</span>
+            <h1 class="text-5xl md:text-7xl font-black tracking-tighter mb-8">Your network is <br>your <span class="text-gradient">net worth.</span></h1>
+            <p class="text-xl text-cyan-50 max-w-3xl mx-auto font-light leading-relaxed">Working alone doesn't mean working in isolation. Join South Tamil Nadu's most vibrant community of creators, developers, and independent founders.</p>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2">
+                <div class="overflow-hidden rounded-[3rem] shadow-2xl group border-[6px] border-gray-50">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=800" class="w-full h-[500px] object-cover group-hover:scale-105 transition duration-700" alt="Networking">
+                </div>
+            </div>
+            <div class="lg:w-1/2">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6 tracking-tight">Find your next partner here.</h2>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">Need a UI designer for your app? Looking for a backend developer to scale your project? The talent you need is likely sitting right across the room.</p>
+                
+                <div class="space-y-6">
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 flex items-center smooth-hover hover:shadow-md">
+                        <i class="fa-solid fa-code text-cyan-600 text-3xl mr-6"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-lg">Tech Talent</h4>
+                            <p class="text-gray-500 text-sm">Connect with local React, Node, and AI developers.</p>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 flex items-center smooth-hover hover:shadow-md">
+                        <i class="fa-solid fa-bullhorn text-cyan-600 text-3xl mr-6"></i>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-lg">Marketing Experts</h4>
+                            <p class="text-gray-500 text-sm">Find SEO specialists and digital marketers to scale your idea.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 tracking-tight">Regular Hub Events</h2>
+                <div class="w-20 h-1.5 bg-cyan-600 mx-auto mt-6 rounded-full"></div>
+                <p class="mt-6 text-xl text-gray-600 max-w-2xl mx-auto">We host regular events designed to upskill you, inspire you, and help you find new business opportunities.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                <div class="bg-white p-10 rounded-[2.5rem] shadow-sm border border-gray-200 smooth-hover hover:-translate-y-2 hover:shadow-lg">
+                    <div class="flex items-center justify-between mb-6">
+                        <i class="fa-solid fa-laptop-code text-4xl text-cyan-600"></i>
+                        <span class="bg-cyan-50 text-cyan-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Monthly</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Weekend Hackathons</h3>
+                    <p class="text-gray-600 leading-relaxed">Form teams with other hub members and build a working prototype in 48 hours. Great for testing new ideas.</p>
+                </div>
+
+                <div class="bg-white p-10 rounded-[2.5rem] shadow-sm border border-gray-200 smooth-hover hover:-translate-y-2 hover:shadow-lg">
+                    <div class="flex items-center justify-between mb-6">
+                        <i class="fa-solid fa-mug-hot text-4xl text-cyan-600"></i>
+                        <span class="bg-cyan-50 text-cyan-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Weekly</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Founders' Breakfast</h3>
+                    <p class="text-gray-600 leading-relaxed">Every Friday morning, grab a coffee and discuss challenges, wins, and strategies with fellow independent creators.</p>
+                </div>
+
+                <div class="bg-white p-10 rounded-[2.5rem] shadow-sm border border-gray-200 smooth-hover hover:-translate-y-2 hover:shadow-lg">
+                    <div class="flex items-center justify-between mb-6">
+                        <i class="fa-solid fa-money-bill-trend-up text-4xl text-cyan-600"></i>
+                        <span class="bg-cyan-50 text-cyan-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Quarterly</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Pitch & Invest</h3>
+                    <p class="text-gray-600 leading-relaxed">We invite local Angel Investors and VCs. You get 5 minutes to pitch your freelance business or startup idea.</p>
+                </div>
+
+                <div class="bg-white p-10 rounded-[2.5rem] shadow-sm border border-gray-200 smooth-hover hover:-translate-y-2 hover:shadow-lg">
+                    <div class="flex items-center justify-between mb-6">
+                        <i class="fa-solid fa-book-open-reader text-4xl text-cyan-600"></i>
+                        <span class="bg-cyan-50 text-cyan-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Bi-Weekly</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Upskill Workshops</h3>
+                    <p class="text-gray-600 leading-relaxed">Learn SEO, advanced React, or Taxation for Freelancers from industry experts visiting our hub.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-20">
+                <a href="freelance-pricing.html" class="inline-block bg-gray-900 text-white font-black px-12 py-5 rounded-full hover:bg-cyan-600 transition shadow-xl text-lg transform hover:-translate-y-1">Join the Community</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-950 text-gray-400 py-12 border-t border-cyan-900">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p>&copy; 2026 company IT Park Freelance Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

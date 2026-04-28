@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelance Plans & Pricing | company IT Park</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .smooth-hover { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .hero-gradient { background: linear-gradient(135deg, #0f172a 0%, #0891b2 100%); }
+        .card-image-gradient-light { background: linear-gradient(to top, #ffffff 5%, transparent 100%); }
+        .card-image-gradient-dark { background: linear-gradient(to top, #111827 5%, transparent 100%); }
+        .freelance-glow { box-shadow: 0 0 50px rgba(6, 182, 212, 0.3); }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800 antialiased overflow-x-hidden">
+
+    <nav class="bg-white/95 backdrop-blur-md shadow-sm fixed w-full z-50 top-0 transition-all duration-300 h-24 flex items-center border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex justify-between items-center">
+            <a href="freelance.html" class="flex items-center gap-3 cursor-pointer group">
+                <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\companylogo1.png" alt="company Logo" class="h-12 w-auto transform group-hover:scale-105 transition">
+                <div class="hidden sm:block border-l-2 border-gray-300 pl-3">
+                    <span class="block text-sm font-black text-gray-900 tracking-widest uppercase">Freelance</span>
+                    <span class="block text-xs font-bold text-cyan-600 tracking-widest uppercase">Ecosystem</span>
+                </div>
+            </a>
+            <div class="hidden lg:flex space-x-7 items-center font-bold text-gray-700 text-sm tracking-wide">
+                <a href="freelance.html" class="hover:text-cyan-600 transition">Hub Home</a>
+                <a href="freelance-desks.html" class="hover:text-cyan-600 transition">Desk Plans</a>
+                <a href="freelance-amenities.html" class="hover:text-cyan-600 transition">Perks</a>
+                <a href="freelance-pricing.html" class="text-cyan-600 border-b-2 border-cyan-600 pb-1">Pricing</a>
+                <a href="index.html" class="text-gray-400 hover:text-cyan-600 transition flex items-center border-l border-gray-200 pl-6"><i class="fa-solid fa-building mr-2"></i> IT Park</a>
+                <a href="booking.html" class="bg-cyan-600 text-white px-7 py-3 rounded-full shadow-lg hover:bg-cyan-700 transition transform hover:-translate-y-1">Book a Desk</a>
+            </div>
+            <div class="lg:hidden flex items-center"><button id="mobile-menu-btn" class="text-gray-600 hover:text-cyan-600 text-3xl"><i class="fa-solid fa-bars"></i></button></div>
+        </div>
+    </nav>
+
+    <section class="relative pt-40 pb-32 hero-gradient text-white text-center">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+        <div class="max-w-4xl mx-auto px-4 relative z-10">
+            <span class="text-cyan-300 font-bold uppercase tracking-widest text-sm mb-4 block">Transparent Pricing</span>
+            <h1 class="text-5xl md:text-7xl font-black tracking-tighter mb-6">Invest in your Setup.</h1>
+            <p class="text-xl text-cyan-50 font-light max-w-2xl mx-auto leading-relaxed">No hidden fees, no massive lock-in periods. Pay month-to-month and scale your workspace as your independent business grows.</p>
+        </div>
+    </section>
+
+    <section class="py-24 bg-gray-50 -mt-20 relative z-20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-stretch">
+                
+                <div class="bg-gray-900 rounded-[2.5rem] shadow-2xl border-2 border-cyan-500 flex flex-col overflow-hidden smooth-hover hover:-translate-y-2 group relative freelance-glow">
+                    <div class="absolute top-4 right-4 bg-cyan-600 text-white px-4 py-1 rounded-full text-xs font-black tracking-widest uppercase z-20 shadow-md">Most Popular</div>
+                    <div class="h-56 relative w-full overflow-hidden">
+                        <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\company5.jpeg" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700 opacity-80">
+                        <div class="absolute inset-0 card-image-gradient-dark"></div>
+                        <h3 class="absolute bottom-4 left-8 text-3xl font-black text-white">Flexi Desk</h3>
+                    </div>
+                    <div class="p-8 pt-2 flex-grow flex flex-col text-white">
+                        <p class="text-cyan-300 font-medium mb-6">For Remote Workers</p>
+                        <div class="mb-8 border-b border-gray-700 pb-8">
+                            <span class="text-6xl font-black text-cyan-400">₹4,500</span><span class="text-gray-400 font-bold">/mo</span>
+                        </div>
+                        <ul class="space-y-4 text-gray-300 font-medium mb-10 flex-grow">
+                            <li class="flex items-start"><i class="fa-solid fa-check text-cyan-400 mt-1 mr-3 text-xl"></i> <span class="text-white font-bold">Open Hot-Desk Seating</span></li>
+                            <li class="flex items-start"><i class="fa-solid fa-check text-cyan-400 mt-1 mr-3 text-xl"></i> <span>High-Speed Wi-Fi Zone</span></li>
+                            <li class="flex items-start"><i class="fa-solid fa-check text-cyan-400 mt-1 mr-3 text-xl"></i> <span>Unlimited Pantry Access</span></li>
+                            <li class="flex items-start"><i class="fa-solid fa-check text-cyan-400 mt-1 mr-3 text-xl"></i> <span>2 Hrs Meeting Room Credit</span></li>
+                        </ul>
+                        <a href="booking.html" class="w-full text-center bg-cyan-500 text-gray-900 font-black text-lg py-4 rounded-xl hover:bg-cyan-400 transition shadow-lg">Get Your Pass</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-[2.5rem] shadow-xl border border-gray-200 flex flex-col overflow-hidden smooth-hover hover:-translate-y-2 group lg:mb-4">
+                    <div class="h-56 relative w-full overflow-hidden">
+                        <img src="C:\Users\DELL\OneDrive\Desktop\company intern\company\images\company22.jpeg" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                        <div class="absolute inset-0 card-image-gradient-light"></div>
+                        <h3 class="absolute bottom-4 left-8 text-3xl font-black text-gray-900">Dedicated Desk</h3>
+                    </div>
+                    <div class="p-8 pt-2 flex-grow flex flex-col">
+                        <p class="text-gray-500 font-medium mb-6">For Power Users</p>
+                        <div class="mb-8 border-b border-gray-100 pb-8">
+                            <span class="text-6xl font-black text-gray-900">₹6,500</span><span class="text-gray-500 font-bold">/mo</span>
+                        </div>
+                        <ul class="space-y-4 text-gray-600 font-medium mb-10 flex-grow">
+                            <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mt-1 mr-3 text-xl"></i> <span class="text-gray-900 font-bold">Reserved Fixed Setup</span></li>
+                            <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mt-1 mr-3 text-xl"></i> <span>Personal Lockable Drawer</span></li>
+                            <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mt-1 mr-3 text-xl"></i> <span>Leave Monitor Overnight</span></li>
+                            <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mt-1 mr-3 text-xl"></i> <span>5 Hrs Meeting Room Credit</span></li>
+                        </ul>
+                        <a href="booking.html" class="w-full text-center bg-gray-900 text-white font-bold text-lg py-4 rounded-xl hover:bg-gray-800 transition">Book Dedicated</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white border-t border-gray-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight">Compare Plans</h2>
+                <div class="w-24 h-1.5 bg-cyan-500 mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="overflow-x-auto bg-white rounded-3xl border border-gray-200 shadow-xl">
+                <table class="w-full text-left border-collapse min-w-[600px]">
+                    <thead>
+                        <tr class="bg-gray-900 text-white">
+                            <th class="p-6 font-bold w-1/3 text-lg">Features</th>
+                            <th class="p-6 font-bold w-1/3 text-center text-lg border-l border-gray-700 text-cyan-300">Flexi Desk</th>
+                            <th class="p-6 font-bold w-1/3 text-center text-lg border-l border-gray-700">Dedicated Desk</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700 font-medium">
+                        <tr class="hover:bg-gray-50 transition border-b border-gray-100">
+                            <td class="p-6 text-gray-900 font-bold">Access Timings</td>
+                            <td class="p-6 text-center border-l border-gray-100">9 AM - 8 PM</td>
+                            <td class="p-6 text-center font-bold text-gray-900 border-l border-gray-100">24/7 Access</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition border-b border-gray-100">
+                            <td class="p-6 text-gray-900 font-bold">Leave Equipment Overnight</td>
+                            <td class="p-6 text-center text-gray-300 border-l border-gray-100"><i class="fa-solid fa-xmark text-xl"></i> (Clean Desk)</td>
+                            <td class="p-6 text-center text-green-500 border-l border-gray-100"><i class="fa-solid fa-check text-xl"></i></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition border-b border-gray-100">
+                            <td class="p-6 text-gray-900 font-bold">Lockable Storage</td>
+                            <td class="p-6 text-center text-gray-300 border-l border-gray-100"><i class="fa-solid fa-minus text-xl"></i></td>
+                            <td class="p-6 text-center text-green-500 border-l border-gray-100"><i class="fa-solid fa-check text-xl"></i> Included</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition border-b border-gray-100">
+                            <td class="p-6 text-gray-900 font-bold">Meeting Room Credits</td>
+                            <td class="p-6 text-center font-bold text-cyan-600 border-l border-gray-100">2 Hours / Month</td>
+                            <td class="p-6 text-center font-bold border-l border-gray-100">5 Hours / Month</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-950 text-gray-400 py-12 border-t border-cyan-900">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p>&copy; 2026 company IT Park Freelance Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => { menu.classList.toggle('hidden'); });
+    </script>
+</body>
+</html>
